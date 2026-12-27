@@ -3,6 +3,7 @@
 | Project | Summary |
 |---|---|
 | [diffdrive-ekf-navigation](https://github.com/shahnawaz05/diffdrive-ekf-navigation) | Warehouse delivery robot: an EKF with markers, gyro bias and wheel scale (0.8 cm RMSE over 104 m tours), A* planning, and pure pursuit, DWA and a PPO policy compared on 60 unseen maps with walking people. Includes a ROS 2 / Gazebo package. |
+| [arm-kinematics](https://github.com/shahnawaz05/arm-kinematics) | Forward and inverse kinematics for robot arms in C++17, tested against the Modern Robotics library. Levenberg-Marquardt solves 10,000 random UR5e poses in 20 µs on average without heap allocation, and a closed form finds all solutions in 4 µs. |
 | [delay-aware-output-feedback](https://github.com/shahnawaz05/delay-aware-output-feedback) | Cart-pole control from encoders through a delayed loop: Kalman filter, LQG, loop transfer recovery and a delay predictor, with exact delay margins for fractional delays, and PID tuning under a delay margin constraint. |
 | [robust-cartpole-control](https://github.com/shahnawaz05/robust-cartpole-control) | PID, LQR and PPO on a nonlinear cart-pole, tested on longer poles, pushes, sensor noise and actuator delay, with stability margins and regions of attraction. |
 
